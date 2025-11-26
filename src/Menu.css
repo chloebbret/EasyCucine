@@ -1,0 +1,37 @@
+.Menu-logo {
+    height: 50px;
+    width: 50px;
+    position: relative;
+    left: 10px;
+}
+
+.menu-container {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 40px;
+}
+
+.menu-nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.menu-nav li {
+    cursor: pointer;
+    padding: 10px 20px;
+    border-radius: 6px;
+    transition: 0.2s;
+    font-size: 18px;
+}
+
+.menu-nav li:hover {
+    background-color: #eee;
+}
+
+.menu-nav .active {
+    background-color: #333;
+    color: white;
+}
