@@ -1,0 +1,50 @@
+.Menu {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    /*justify-content: space-between;*/
+    align-items: center;
+    padding: 12px 24px;
+    background-color: #8783c3;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    z-index: 1000;
+    width: 497px;
+    height: 6%;
+}
+
+.Menu-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.Menu-logo {
+    height: 86px;
+}
+
+.Menu-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+.Menu-links {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    position: relative;
+    left: 50px;
+}
+
+.Menu-links a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+}
+
+.Menu-links a:hover {
+    color: #ffe8d5;
+}

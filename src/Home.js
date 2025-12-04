@@ -1,14 +1,11 @@
 import './Home.css';
-import './Menu.css';
-import './Menu.js';
+import './components/Menu.css';
+import Menu from './components/Menu';
 import logo from './EasyCucine.png'
 function Home() {
   return (
     <div className="Home">
-      <header className="Home-header">
-        <img src={logo} className="Menu-logo" alt="logo" />
-      </header>
-
+      <Menu />
       <div className="Home-content">
         <p>cc</p>
       </div>
